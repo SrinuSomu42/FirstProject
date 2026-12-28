@@ -10,5 +10,6 @@ public class Student {
         System.out.println("Marks :"+marks);
         System.out.println("Course:"+course);
         System.out.println("College: "+college);
+        System.out.println("Bachelor of Computer Application");
     }
 }
