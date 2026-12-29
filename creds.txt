@@ -1,2 +1,0 @@
-username= sri02
-password = nu03
